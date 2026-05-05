@@ -1,0 +1,3 @@
+ALTER TABLE customers
+ADD COLUMN IF NOT EXISTS store_signage TEXT,
+ADD COLUMN IF NOT EXISTS payment_method TEXT;

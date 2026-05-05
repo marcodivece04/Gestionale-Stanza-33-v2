@@ -1,0 +1,3 @@
+ALTER TABLE agents
+  ADD COLUMN IF NOT EXISTS last_name TEXT,
+  ADD COLUMN IF NOT EXISTS commission_percent NUMERIC(5,2);
